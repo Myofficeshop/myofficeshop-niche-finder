@@ -1,0 +1,15 @@
+import { createRequire } from 'node:module';
+import path from 'node:path'; import { fileURLToPath } from 'node:url';
+const require = createRequire(import.meta.url);
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const pw = require(process.env.PLAYWRIGHT_PATH || path.resolve(root, '../.recovery-presentation-build/node_modules/playwright-core'));
+const b = await pw.chromium.launch({ executablePath: process.env.CHROME || '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', headless: true });
+const p = await (await b.newContext({ viewport: { width: 1100, height: 900 }, deviceScaleFactor: 2 })).newPage();
+const errs = []; p.on('pageerror', e => errs.push(e.message));
+await p.goto('file://' + path.join(root, 'index.html'));
+await p.setInputFiles('#file', path.join(root, 'data', 'real-orders.csv'));
+await p.waitForSelector('#results:not(.hidden)');
+const cards = p.locator('#results .card');
+await cards.nth(0).screenshot({ path: path.join(root, 'assets', 'real-niche.png') });
+await cards.nth(2).screenshot({ path: path.join(root, 'assets', 'real-categories.png') });
+console.log('errors:', errs.length ? errs : 'none'); await b.close();

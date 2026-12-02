@@ -1,0 +1,15 @@
+import { createRequire } from 'node:module';
+import path from 'node:path'; import { fileURLToPath } from 'node:url';
+const require = createRequire(import.meta.url);
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const pw = require(process.env.PLAYWRIGHT_PATH || path.resolve(root, '../.recovery-presentation-build/node_modules/playwright-core'));
+const b = await pw.chromium.launch({ executablePath: process.env.CHROME || '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', headless: true });
+const p = await (await b.newContext({ viewport: { width: 1280, height: 900 }, deviceScaleFactor: 1.5 })).newPage();
+const errs = []; p.on('pageerror', e => errs.push(e.message)); p.on('console', m => m.type() === 'error' && errs.push(m.text()));
+await p.goto('file://' + path.join(root, 'index.html'));
+await p.setInputFiles('#file', process.env.CSV || path.join(root, 'sample', 'sample-orders.csv'));
+await p.waitForSelector('#results:not(.hidden)');
+await p.screenshot({ path: path.join(root, 'assets', 'shot-full.png'), fullPage: true });
+await p.screenshot({ path: path.join(root, 'assets', '' + (process.env.OUT || 'slide-desktop') + '.png'), clip: { x: 0, y: 0, width: 1280, height: 900 } });
+console.log('errors:', errs.length ? errs : 'none');
+await b.close();
