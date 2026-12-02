@@ -1,0 +1,2 @@
+order id,date,product,category,channel,quantity,unit price incl vat,unit cost excl vat,commission pct,shipping cost,returned,customer
+1001,2026-11-03,A4 paper Maestro 500 sheets,Office paper,emag,1,21,12,10,12,no,

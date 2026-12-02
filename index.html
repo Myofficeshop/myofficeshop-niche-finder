@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MyOfficeShop Niche Finder</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to results</a>
+<header class="top"><div class="wrap bar"><span class="logo" aria-hidden="true">N</span><strong>MyOfficeShop <span class="b">Niche Finder</span></strong></div></header>
+<main id="main" class="wrap">
+  <h1>Which products earn money, and where is the niche?</h1>
+  <p class="lead">Load your orders. The page works out the real profit of every product after VAT, cost, commission, shipping and returns, and tells you what to keep, fix or drop. Your file never leaves this device.</p>
+
+  <section class="card" aria-labelledby="s1">
+    <h2 id="s1">1. Load your orders (CSV)</h2>
+    <label class="btn primary" for="file">Choose a CSV file</label>
+    <input id="file" type="file" accept=".csv,text/csv" class="hidden-input">
+    <button id="sample" class="link" type="button">Try with sample data (made up, not real)</button>
+    <p class="hint">Needed columns: product, category, quantity, unit price incl. VAT, unit cost excl. VAT. Optional: channel, commission %, shipping cost, returned, customer, order id. <a href="template.csv" download>Download the template</a>.</p>
+    <p id="msg" class="msg" role="status"></p>
+  </section>
+
+  <section id="settings" class="card hidden" aria-labelledby="s2">
+    <h2 id="s2">2. Your rules</h2>
+    <div class="grid">
+      <label>Fixed costs per month (lei)<input id="fixed" type="number" min="0" step="1" value="808"></label>
+      <label>Months in this file<input id="months" type="number" min="1" step="1" value="1"></label>
+      <label>Minimum orders to decide<input id="minOrders" type="number" min="1" step="1" value="5"></label>
+      <label>Keep if margin is at least (%)<input id="keepMargin" type="number" min="0" step="1" value="15"></label>
+    </div>
+  </section>
+
+  <section id="results" class="hidden" aria-live="polite">
+    <div class="card" aria-labelledby="s3">
+      <h2 id="s3">Your niche</h2>
+      <div id="niche"></div>
+    </div>
+    <div class="card" aria-labelledby="s4">
+      <h2 id="s4">Totals</h2>
+      <div id="totals" class="totals"></div>
+    </div>
+    <div class="card" aria-labelledby="s5">
+      <h2 id="s5">Categories</h2>
+      <div class="scroll"><table id="cats"></table></div>
+    </div>
+    <div class="card" aria-labelledby="s6">
+      <h2 id="s6">Products</h2>
+      <div class="scroll"><table id="prods"></table></div>
+    </div>
+    <div class="card" aria-labelledby="s7">
+      <h2 id="s7">Channels</h2>
+      <div class="scroll"><table id="chans"></table></div>
+    </div>
+    <p class="hint">How profit is counted: price divided by 1.21 (VAT), minus unit cost, minus commission on the price incl. VAT, minus shipping. A returned order earns nothing and still costs the shipping. Rules are in <code>analysis.js</code> and tested.</p>
+    <button id="print" class="link" type="button">Save as PDF</button>
+  </section>
+</main>
+<script src="analysis.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
