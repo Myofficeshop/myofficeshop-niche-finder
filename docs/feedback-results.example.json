@@ -1,0 +1,17 @@
+[
+  {
+    "_note": "EXAMPLE OF THE FORMAT ONLY. These are not real results.",
+    "role": "online seller",
+    "device": "laptop",
+    "tasks": [
+      { "result": "yes", "seconds": 20 },
+      { "result": "yes", "seconds": 35 },
+      { "result": "yes", "seconds": 25 },
+      { "result": "helped", "seconds": 80 },
+      { "result": "yes", "seconds": 40 }
+    ],
+    "sus": [4, 2, 4, 1, 4, 2, 5, 2, 4, 1],
+    "answers": { "hardest": "text from the tester", "ownData": "text", "trust": "text", "missing": "text", "format": "text" },
+    "changes": ["what was changed because of this tester, if anything"]
+  }
+]
