@@ -10,10 +10,12 @@ No install. Open `index.html`, choose a CSV (see `template.csv` and `docs/data-n
 ## Check it
 ```bash
 node --test tests/     # profit maths, CSV parsing, verdict rules, ranking
+node tools/shot.mjs    # loads the sample file in Chrome and screenshots it (needs playwright-core)
+node tools/report.mjs  # builds docs/evaluation-report.md from docs/feedback-results.json
 ```
 
 ## Deploy (GitHub Pages)
-In the repository: Settings, Pages, Source "Deploy from a branch", branch `main`, folder `/ (root)`. The live page is at https://myofficeshop.github.io/myofficeshop-niche-finder/ (the "sample data" button works there).
+Push to a repository, Settings, Pages, deploy from branch `main`, folder `/ (root)`. `.nojekyll` is included.
 
 ## What is where
 `index.html`, `styles.css`, `app.js`: the page. `analysis.js`: all calculations (tested). `sample/`: made-up data for testing only. `docs/`: concept, distribution plan, user test script, evaluation report, data format and how the real results were produced. 
