@@ -1,0 +1,108 @@
+order id,date,product,category,channel,quantity,unit price incl vat,unit cost excl vat,commission pct,shipping cost,returned,customer
+1001,2026-11-05,SAMPLE Paper A,Office paper,trendyol,10,21,10.5,10,6.29,no,c6
+1002,2026-11-19,SAMPLE Paper A,Office paper,emag,10,21,10.5,10,6.15,no,c2
+1003,2026-11-08,SAMPLE Paper A,Office paper,emag,5,21,10.5,10,6.24,no,c4
+1004,2026-11-21,SAMPLE Paper A,Office paper,emag,5,21,10.5,10,6.2,no,c9
+1005,2026-11-28,SAMPLE Paper A,Office paper,emag,10,21,10.5,10,7.68,no,c10
+1006,2026-11-10,SAMPLE Paper A,Office paper,emag,10,21,10.5,10,8.33,no,c6
+1007,2026-11-04,SAMPLE Paper A,Office paper,emag,10,21,10.5,10,8.48,no,c9
+1008,2026-11-14,SAMPLE Paper A,Office paper,trendyol,5,21,10.5,10,8.34,no,c5
+1009,2026-11-08,SAMPLE Paper A,Office paper,emag,10,21,10.5,10,6.33,no,c8
+1010,2026-11-11,SAMPLE Paper A,Office paper,trendyol,10,21,10.5,10,8.44,no,c9
+1011,2026-11-14,SAMPLE Paper A,Office paper,emag,10,21,10.5,10,6.61,no,c1
+1012,2026-11-22,SAMPLE Paper A,Office paper,emag,10,21,10.5,10,7.36,no,c8
+1013,2026-11-19,SAMPLE Paper A,Office paper,trendyol,10,21,10.5,10,9.36,no,c8
+1014,2026-11-23,SAMPLE Paper A,Office paper,emag,10,21,10.5,10,8.92,no,c10
+1015,2026-11-22,SAMPLE Paper A,Office paper,trendyol,10,21,10.5,10,8.87,no,c6
+1016,2026-11-01,SAMPLE Paper A,Office paper,trendyol,10,21,10.5,10,6.67,no,c1
+1017,2026-11-07,SAMPLE Paper A,Office paper,trendyol,10,21,10.5,10,8.95,no,c8
+1018,2026-11-03,SAMPLE Paper A,Office paper,emag,5,21,10.5,10,7.61,no,c3
+1019,2026-11-28,SAMPLE Paper B,Office paper,trendyol,2,29,21,10,7.66,no,c7
+1020,2026-11-08,SAMPLE Paper B,Office paper,emag,1,29,21,10,6.7,no,c4
+1021,2026-11-01,SAMPLE Paper B,Office paper,trendyol,2,29,21,10,6.73,no,c3
+1022,2026-11-14,SAMPLE Paper B,Office paper,trendyol,2,29,21,10,8.27,no,c12
+1023,2026-11-28,SAMPLE Paper B,Office paper,emag,1,29,21,10,9.6,no,c11
+1024,2026-11-26,SAMPLE Paper B,Office paper,trendyol,1,29,21,10,7.6,no,c11
+1025,2026-11-13,SAMPLE Paper B,Office paper,emag,1,29,21,10,6.27,no,c3
+1026,2026-11-04,SAMPLE Paper B,Office paper,trendyol,2,29,21,10,6.21,yes,c3
+1027,2026-11-18,SAMPLE Paper B,Office paper,emag,1,29,21,10,8.45,no,c4
+1028,2026-11-20,SAMPLE Paper B,Office paper,trendyol,1,29,21,10,8.54,no,c10
+1029,2026-11-12,SAMPLE Paper B,Office paper,trendyol,1,29,21,10,6.46,no,c8
+1030,2026-11-16,SAMPLE Paper B,Office paper,trendyol,1,29,21,10,6.34,no,c6
+1031,2026-11-24,SAMPLE Paper B,Office paper,trendyol,1,29,21,10,9.32,no,c1
+1032,2026-11-07,SAMPLE Paper B,Office paper,trendyol,1,29,21,10,8.76,no,c9
+1033,2026-11-10,SAMPLE Paper B,Office paper,emag,2,29,21,10,9.38,no,c3
+1034,2026-11-12,SAMPLE Paper B,Office paper,emag,2,29,21,10,8.17,no,c11
+1035,2026-11-08,SAMPLE Paper B,Office paper,emag,1,29,21,10,9.27,no,c4
+1036,2026-11-07,SAMPLE Paper B,Office paper,trendyol,1,29,21,10,8.92,no,c5
+1037,2026-11-16,SAMPLE Paper B,Office paper,trendyol,1,29,21,10,8.77,no,c8
+1038,2026-11-26,SAMPLE Paper B,Office paper,trendyol,1,29,21,10,6.32,no,c8
+1039,2026-11-07,SAMPLE Paper B,Office paper,trendyol,1,29,21,10,7.93,no,c10
+1040,2026-11-16,SAMPLE Rug,Home decor,trendyol,2,168.9,85,12,6.34,no,c7
+1041,2026-11-26,SAMPLE Rug,Home decor,emag,1,168.9,85,12,9.56,no,c11
+1042,2026-11-11,SAMPLE Rug,Home decor,emag,2,168.9,85,12,7.58,no,c2
+1043,2026-11-24,SAMPLE Rug,Home decor,emag,1,168.9,85,12,9.97,yes,c10
+1044,2026-11-15,SAMPLE Rug,Home decor,emag,2,168.9,85,12,9.31,no,c11
+1045,2026-11-12,SAMPLE Rug,Home decor,emag,2,168.9,85,12,8.19,yes,c12
+1046,2026-11-21,SAMPLE Rug,Home decor,emag,2,168.9,85,12,9.0,no,c4
+1047,2026-11-27,SAMPLE Rug,Home decor,emag,1,168.9,85,12,7.01,no,c4
+1048,2026-11-11,SAMPLE Shelf,Kitchen,trendyol,2,84.9,40,13,9.34,no,c12
+1049,2026-11-12,SAMPLE Shelf,Kitchen,trendyol,2,84.9,40,13,9.31,no,c3
+1050,2026-11-18,SAMPLE Shelf,Kitchen,emag,1,84.9,40,13,9.49,no,c10
+1051,2026-11-01,SAMPLE Shelf,Kitchen,emag,1,84.9,40,13,6.57,no,c2
+1052,2026-11-18,SAMPLE Shelf,Kitchen,emag,1,84.9,40,13,8.73,no,c8
+1053,2026-11-26,SAMPLE Shelf,Kitchen,emag,1,84.9,40,13,6.99,no,c2
+1054,2026-11-17,SAMPLE Shelf,Kitchen,trendyol,1,84.9,40,13,9.04,no,c8
+1055,2026-11-11,SAMPLE Shelf,Kitchen,emag,1,84.9,40,13,7.81,no,c8
+1056,2026-11-17,SAMPLE Shelf,Kitchen,emag,1,84.9,40,13,9.69,no,c4
+1057,2026-11-27,SAMPLE Shelf,Kitchen,trendyol,1,84.9,40,13,7.67,no,c6
+1058,2026-11-03,SAMPLE Shelf,Kitchen,emag,2,84.9,40,13,6.29,no,c2
+1059,2026-11-25,SAMPLE Shelf,Kitchen,emag,1,84.9,40,13,6.57,no,c8
+1060,2026-11-08,SAMPLE Shelf,Kitchen,emag,2,84.9,40,13,9.54,no,c11
+1061,2026-11-27,SAMPLE Shelf,Kitchen,emag,1,84.9,40,13,8.83,no,c7
+1062,2026-11-11,SAMPLE Shelf,Kitchen,trendyol,1,84.9,40,13,7.43,no,c6
+1063,2026-11-01,SAMPLE Shelf,Kitchen,trendyol,2,84.9,40,13,7.76,yes,c6
+1064,2026-11-17,SAMPLE Shelf,Kitchen,trendyol,1,84.9,40,13,6.45,no,c4
+1065,2026-11-04,SAMPLE Shelf,Kitchen,emag,1,84.9,40,13,7.09,no,c3
+1066,2026-11-09,SAMPLE Shelf,Kitchen,emag,2,84.9,40,13,9.4,no,c5
+1067,2026-11-13,SAMPLE Shelf,Kitchen,emag,2,84.9,40,13,8.8,no,c1
+1068,2026-11-26,SAMPLE Shelf,Kitchen,emag,2,84.9,40,13,9.58,no,c1
+1069,2026-11-21,SAMPLE Shelf,Kitchen,emag,1,84.9,40,13,6.33,no,c2
+1070,2026-11-09,SAMPLE Shelf,Kitchen,emag,2,84.9,40,13,6.05,no,c7
+1071,2026-11-09,SAMPLE Shelf,Kitchen,emag,1,84.9,40,13,8.11,no,c2
+1072,2026-11-06,SAMPLE Shelf,Kitchen,trendyol,1,84.9,40,13,6.72,no,c11
+1073,2026-11-10,SAMPLE Shelf,Kitchen,emag,1,84.9,40,13,7.78,no,c5
+1074,2026-11-26,SAMPLE Lamp,Home decor,emag,1,85.9,62,15,6.15,yes,c9
+1075,2026-11-18,SAMPLE Lamp,Home decor,emag,2,85.9,62,15,7.9,no,c2
+1076,2026-11-22,SAMPLE Lamp,Home decor,trendyol,2,85.9,62,15,7.98,no,c7
+1077,2026-11-17,SAMPLE Lamp,Home decor,trendyol,2,85.9,62,15,6.86,no,c4
+1078,2026-11-27,SAMPLE Lamp,Home decor,emag,1,85.9,62,15,9.96,no,c3
+1079,2026-11-01,SAMPLE Lamp,Home decor,emag,2,85.9,62,15,8.96,no,c3
+1080,2026-11-02,SAMPLE Lamp,Home decor,emag,2,85.9,62,15,9.37,no,c11
+1081,2026-11-10,SAMPLE Lamp,Home decor,emag,2,85.9,62,15,7.17,no,c3
+1082,2026-11-09,SAMPLE Lamp,Home decor,trendyol,1,85.9,62,15,7.05,no,c9
+1083,2026-11-11,SAMPLE Lamp,Home decor,emag,1,85.9,62,15,9.86,no,c6
+1084,2026-11-06,SAMPLE Lamp,Home decor,emag,1,85.9,62,15,7.53,no,c9
+1085,2026-11-21,SAMPLE Lamp,Home decor,emag,1,85.9,62,15,8.02,yes,c5
+1086,2026-11-27,SAMPLE Lamp,Home decor,emag,1,85.9,62,15,7.6,yes,c1
+1087,2026-11-10,SAMPLE Lamp,Home decor,trendyol,2,85.9,62,15,6.93,no,c9
+1088,2026-11-28,SAMPLE Lamp,Home decor,emag,2,85.9,62,15,9.57,no,c10
+1089,2026-11-13,SAMPLE Lamp,Home decor,trendyol,2,85.9,62,15,9.94,no,c12
+1090,2026-11-20,SAMPLE Lamp,Home decor,emag,1,85.9,62,15,9.3,no,c9
+1091,2026-11-21,SAMPLE Lamp,Home decor,trendyol,2,85.9,62,15,8.8,no,c9
+1092,2026-11-25,SAMPLE Lamp,Home decor,emag,2,85.9,62,15,8.34,no,c11
+1093,2026-11-03,SAMPLE Brush,Bathroom,emag,1,188.9,150,16,6.53,no,c2
+1094,2026-11-13,SAMPLE Brush,Bathroom,trendyol,1,188.9,150,16,8.51,no,c11
+1095,2026-11-08,SAMPLE Brush,Bathroom,trendyol,1,188.9,150,16,6.01,no,c12
+1096,2026-11-17,SAMPLE Brush,Bathroom,emag,1,188.9,150,16,8.98,no,c2
+1097,2026-11-28,SAMPLE Brush,Bathroom,trendyol,1,188.9,150,16,8.92,no,c12
+1098,2026-11-21,SAMPLE Brush,Bathroom,trendyol,1,188.9,150,16,9.38,yes,c11
+1099,2026-11-10,SAMPLE Brush,Bathroom,emag,1,188.9,150,16,6.31,no,c5
+1100,2026-11-21,SAMPLE Brush,Bathroom,trendyol,1,188.9,150,16,6.05,yes,c5
+1101,2026-11-22,SAMPLE Brush,Bathroom,emag,1,188.9,150,16,8.7,no,c9
+1102,2026-11-10,SAMPLE Brush,Bathroom,trendyol,1,188.9,150,16,7.87,yes,c9
+1103,2026-11-07,SAMPLE Brush,Bathroom,trendyol,1,188.9,150,16,9.75,yes,c8
+1104,2026-11-03,SAMPLE Brush,Bathroom,trendyol,1,188.9,150,16,7.55,no,c4
+1105,2026-11-03,SAMPLE Brush,Bathroom,emag,1,188.9,150,16,8.99,no,c6
+1106,2026-11-05,SAMPLE Brush,Bathroom,trendyol,1,188.9,150,16,8.81,no,c8
+1107,2026-11-13,SAMPLE Brush,Bathroom,emag,1,188.9,150,16,6.01,no,c8
